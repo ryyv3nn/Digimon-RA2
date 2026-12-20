@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/icon.svg" alt="Digimon Rumble Arena 2 Recompiled icon" width="112" height="112">
+  <img src="docs/images/logo.png" alt="Digimon Rumble Arena 2 Recompiled logo" width="360">
 </p>
 
 <h1 align="center">Digimon Rumble Arena 2 Recompiled</h1>
