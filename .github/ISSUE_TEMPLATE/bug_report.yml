@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a crash, rendering glitch, FPS/pacing bug, or build failure
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please verify your dump matches **SLUS-21067 (USA, Redump, CRC32 `0xA6702034`)** before reporting.
+        **Never attach ISO images, ELF binaries, or extracted game files.**
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug or unexpected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Build with `uv run python tools/build.py all`
+        2. Launch `dra2_pc.exe`
+        3. Press F1 and set ...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: System environment
+      placeholder: "Windows 11 x64, RTX 2050, MSVC 2022 Build Tools, CMake 3.31"
+    validations:
+      required: true
+
+  - type: textarea
+    id: config_logs
+    attributes:
+      label: INI config & console output
+      description: Paste `dra2_pc.user.ini` and relevant terminal logs (no game files).
+      render: text

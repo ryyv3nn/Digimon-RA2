@@ -1,0 +1,33 @@
+# PS2Recomp configuration for Digimon Rumble Arena 2 (USA, SLUS-21067, v1.02)
+# Verified ELF metadata:
+#   File:   game_data/SLUS_210.67
+#   Size:   4,453,128 bytes
+#   Entry:  0x00100008
+#   CRC32:  0xA6702034
+#   SHA256: 590F453C7E39FAEEC8A2E46352B2655A18D1EB6E12FE693FE75583EFCD15DACD
+#
+# Recommended workflow:
+#   1. Run tools/extract_iso.py to populate game_data/ from your legal USA ISO.
+#   2. Export function boundaries from Ghidra using:
+#      third_party/PS2Recomp/ps2xRecomp/tools/ghidra/ExportPS2Functions.java
+#      and save CSV to recomp/ghidra_slus_21067.csv (optional fallback: ps2_analyzer).
+#   3. Run ps2_recomp recomp/slus_21067.toml
+
+[general]
+input = "../game_data/SLUS_210.67"
+output = "out"
+# Uncomment after exporting function boundaries from Ghidra:
+# ghidra_output = "ghidra_slus_21067.csv"
+single_file_output = false
+low_memory_mode = false
+output_worker_threads = 0
+patch_syscalls = false
+patch_cop0 = false
+patch_cache = false
+
+# Add stripped address bindings (e.g. "sceCdRead@0x00XXXXXX") as RE progresses.
+stubs = []
+skip = []
+
+[patches]
+instructions = []

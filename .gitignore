@@ -1,0 +1,66 @@
+# === LEGAL / COPYRIGHTED GAME FILES (NEVER COMMIT) ===
+*.iso
+*.ISO
+*.bin
+*.cue
+*.chd
+*.img
+*.elf
+*.ELF
+*.irx
+*.IRX
+*.res
+*.RES
+SLUS_[0-9][0-9][0-9].[0-9][0-9]
+SLES_[0-9][0-9][0-9].[0-9][0-9]
+SLPS_[0-9][0-9][0-9].[0-9][0-9]
+!recomp/*.toml
+SYSTEM.CNF
+FILEMAP.TXT
+game_data/
+assets/
+extracted/
+rom/
+roms/
+iso/
+
+# === GENERATED RECOMPILATION OUTPUT ===
+recomp/out/
+recomp/generated/
+*.recomp.cpp
+*.recomp.h
+
+# === BUILD ARTIFACTS ===
+build/
+out/
+cmake-build-*/
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.so
+*.dylib
+
+# === RUNTIME / LOCAL USER CONFIG ===
+dra2_pc.user.ini
+logs/
+*.log
+saves/
+memcard/
+
+# === OS / EDITOR / PYTHON ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.venv/

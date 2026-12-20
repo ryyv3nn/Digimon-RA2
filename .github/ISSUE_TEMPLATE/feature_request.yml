@@ -1,0 +1,17 @@
+name: Feature / Enhancement
+description: Suggest a graphics option, FPS/pacing improvement, or PC QoL feature
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Feature description
+      description: What capability or visual/FPS control should be added?
+    validations:
+      required: true
+
+  - type: textarea
+    id: technical
+    attributes:
+      label: Technical context (optional)
+      description: Relevant ELF section, shader idea, INI key, or PS2Recomp hook.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Playing Guide & Troubleshooting
+    url: https://github.com/ryyv3nn/Digimon-RA2/blob/main/docs/PLAYING.md
+    about: Check INI settings, hotkeys, and dump verification first.
+  - name: Building from Source
+    url: https://github.com/ryyv3nn/Digimon-RA2/blob/main/docs/BUILDING.md
+    about: Toolchain setup, Ghidra export, and CMake build steps.
